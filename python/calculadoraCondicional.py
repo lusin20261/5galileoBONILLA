@@ -1,66 +1,72 @@
-print("==================================")
-print("   BIENVENIDO A MI CALCULADORA    ")
-print("==================================")
+
+print("=============================")
+print(" BIENVENIDO A MI CALCULADORA ")
+print("=============================")
 
 while True:
-        print("")
-        print("¿Que operaciones deseas realizar ")
-        print("1. sumar")
-        print("2. restar")
-        print("3. multiplicacion")
-        print("4. division")
-        print("5. potencia")
-        print("6. radicacion")
-        print("7. salir")
-        print("---------------------------------")
+    print("")
+    print("¿QUE OPERACIÓN DESEAS REALIZAR?")
+    print("1.Suma")
+    print("2.Resta")
+    print("3.Multiplicación")
+    print("4.División")
+    print("5.potencia")
+    print("6.radicación")
+    print("7.salir")
+    print("------------------")
 
-        opcion = input("elige una opcion")
+    opción = input("Elige una opción")
 
-        if opcion == "1":
-                num1 = input("ingresa un numero: ")
-                num1 = int(num1)
-                num2 = input (" ingresa un numero: ")
-                num2 = int(num2)
-                print("El resultado de la suma es:",num1+num2)
+    if opción == "1":
+        num1 = input("Ingresa el primer número")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo número")
+        num2 = int(num2)
+        print("El resultado de la suma es :",num1+num2)
 
-        elif opcion =="2":
-                num1 = input("ingresa un numero: ")
-                num1 = int(num1)
-                num2 = input (" ingresa un numero: ")
-                num2 = int(num2)
-                print("El resultado de la resta es:",num1-num2)
+    elif opción == "2":
+        num1 = input("Ingresa el primer número")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo número")
+        num2 = int(num2)
+        print("El resultado de la resta es :",num1-num2)
 
-        elif opcion == "3":
-                num1 = input("ingresa un numero: ")
-                num1 = int(num1)
-                num2 = input (" ingresa un numero: ")
-                num2 = int(num2)
-                print("El resultado de la multiplicacion es:",num1*num2)
+    elif opción == "3":
+            num1 = input("Ingresa el primer número")
+            num1 = int(num1)
+            num2 = input("Ingresa el segundo número")
+            num2 = int(num2)
+            print("El resultado de la multiplicación es :",num1*num2)
 
-        elif opcion =="4":
-                num1 = input("ingresa un numero: ")
-                num1 = int(num1)
-                num2 = input (" ingresa un numero: ")
-                num2 = int(num2)
-                print("El resultado de la division es:",num1/num2)
+    elif opción == "4":
+        num1 = input("Ingresa el primer número")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo número")
+        num2 = int(num2)
+        print("El resultado de la divisisión es :",num1/num2)
 
-        elif opcion == "5": 
-                num1 = input("ingresa un numero: ")
-                num1 = int(num1)
-                num2 = input (" ingresa un numero: ")
-                num2 = int(num2)
-                print("El resultado de la potencia es:",num1**num2)
+    elif opción == "5":
+        num1 = input("Ingresa el primer número")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo número")
+        num2 = int(num2)
+        print("El resultado de la potencia es :",num1**num2)
 
-        elif opcion =="6":         
-                num1 = input("ingresa un numero: ")
-                num1 = int(num1)
-                num2 = input (" ingresa un numero: ")
-                num2 = int(num2)
-                print("El resultado de la radicacion es:",num1**(1/num2))
+    elif opción == "6":
+         num1 = input("Ingresa el primer número")
+         num1 = int(num1)
+         num2 = input("Ingresa el segundo número")
+         num2 = int(num2) 
+         print("El resultado de la radicación es :",num1**(1/num2))
 
-        elif opcion == "7":
-             print("¡Gracias por usar esta calculadora!")   
-             break
+    elif opción == "7":
+         print("!Gracias por usar la calculadora¡")
+         break
 
-             else:
-                 print("Opcion incorrecta.Intenta nuevamente ")
+    else:
+         print("Opción incorrecta.Intenta nuevamente.")
+
+
+         print("=======================================")
+         print("           !HASTA PRONTO¡              ")
+         print("=======================================")
